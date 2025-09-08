@@ -1,2 +1,0 @@
-# invitingsmartgrid
-invitingsmartgrid
